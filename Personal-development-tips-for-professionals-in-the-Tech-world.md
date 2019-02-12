@@ -1,0 +1,19 @@
+Being in the [Tech World](https://www.techworld.com/picture-gallery/careers/professional-development-tips-for-programmers-3583163/), you might have done a lot for the company you have been linked to. Most of the people focus only on the development and progress of the company, and they care less about their personal development. While the short-term impact of the same will help you establish yourself in the organization, you need to realize that your future will be in jeopardy. So, it is important that you also focus on your personal development as you establish yourself in the Tech world.
+
+1. Share your story
+
+Till the time you do not tell others about your story, others will not know about it. If you want to make a mark for yourself and move ahead, you need to be sure that you are letting others know about the hard work you have done in the past and the potential you have to do a lot more for yourself and your company. Frankly, most of the people will be interested in learning about your potentials for the good of the company, and that can be dependent on the potentials you have on a personal level. With this, we are stressing on the point that your personal development is related to your corporate growth and the same will happen when you share your story with others.
+
+2. Check your comfort levels
+
+If you are happy working in the organization, you are currently employed and the position you are currently holding, your growth chances will increase drastically. This is because you are comfortable with what you are currently doing and the way in which things are being handled around you. This is extremely important, and if you feel that you are not comfortable with what you are currently doing, you will not be in a position to get the Liberty you need to develop at a personal level. It is also critical to understand that when you are not comfortable working in a place, you will find it difficult to manage yourself and this will push your personal development away from you. If you don't really want this to happen, you should make sure that you have an idea about what you're doing in order to stay comfortable at work.
+
+3. Overloading yourself will not work for you every time
+
+Why you may feel that you have the potential to take the load of your work as well as of others working in the office, it is advisable not to overload yourself with work because it will give you less time for yourself and for your loved ones. With Limited Hours during the day for everything except work, you need to manage yourself in a way that you get some time to socialize, spend time with your family and friends, and work on development on a personal level. This would not be possible, and you will end up criticizing your choices later on. So, be smart and make sure that you do not make such silly mistakes that may lead to major issues later on.
+
+4. Stay updated with the latest
+
+It is critical for us to stay updated with the latest happenings so that we give ourselves enough time not only to manage things in the best possible way but also learn about the direction in which one should move in order to develop ourselves on a personal level. For this, it is also important that we have an idea about things that are taking place across the world. 
+
+There are many changes taking place in the tech world, and you need to update your knowledge with every change and upgrade. For instance, [IPV6 rent](https://iproyal.com/) was considered to be a point for concern for the masses over the years, but the times have changed, and now the rents for the same have been slashed. This little piece of information can change the lives of millions working in the world of technology. 
